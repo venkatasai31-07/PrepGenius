@@ -1,0 +1,14 @@
+Newton's First Law states that an object at rest stays at rest unless acted upon by an external force.
+Newton's Second Law states that Force equals mass times acceleration (F=ma).
+Newton's Third Law states that for every action there is an equal and opposite reaction.
+The mitochondria is the powerhouse of the cell and produces ATP through cellular respiration.
+Python is a high-level interpreted programming language known for simplicity and readability.
+Machine Learning is a subset of AI that enables systems to learn from data automatically.
+RAG stands for Retrieval Augmented Generation which combines search with language model generation.
+A vector database stores data as high-dimensional vectors for semantic similarity search.
+Deep Learning uses neural networks with many layers to learn complex patterns from data.
+Supervised learning uses labeled training data to train machine learning models.
+SQL is a language used to manage and query relational databases.
+Docker is a platform for developing and running applications in containers.
+Git is a version control system used to track changes in source code.
+An API allows different software applications to communicate with each other.
